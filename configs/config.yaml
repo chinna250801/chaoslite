@@ -1,0 +1,37 @@
+# ChaosLite Configuration
+# Copy to ~/.chaoslite/config.yaml
+
+# Safety settings
+safety:
+  # Whitelist of allowed experiments (empty = all allowed)
+  # allowed_experiments:
+  #   - cpu
+  #   - memory
+  #   - disk
+  
+  # Maximum duration for any experiment (seconds)
+  max_duration: 300
+  
+  # Auto-revert changes on completion
+  auto_revert: true
+  
+  # Require confirmation before running experiments
+  require_confirmation: true
+
+# Logging settings
+logging:
+  # Log level: debug, info, warn, error
+  level: info
+  # Output: stdout, stderr
+  output: stdout
+
+# Default values
+defaults:
+  # Default duration for experiments (seconds)
+  duration: 60
+  # Default load percentage for CPU experiments
+  load_percent: 50
+  # Default memory percentage
+  memory_percent: 50
+  # Default network latency (ms)
+  network_latency: 100
